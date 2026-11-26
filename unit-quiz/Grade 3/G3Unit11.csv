@@ -1,0 +1,16 @@
+Question ID,Question Choices,Question Answers,Question Time,Hints Allowed,Hints,Solution,image
+1,A triangle has three equal sides. Each side is 4 cm long. What is the perimeter of the triangle?,12|12 cm|12cm|12 centimeters,100,N,,Perimeter is the total distance around the boundary: 4 + 4 + 4 = 12 cm. Count every side once.,
+2,"A shape has side lengths: 5 cm, 3 cm, 4 cm, 4 cm, 9 cm, 7 cm. What is the perimeter?",32|32 cm|32cm|32 centimeters,100,N,,Perimeter is the total distance around the boundary: 5 + 3 + 4 + 4 + 9 + 7 = 32 cm. Count every side once.,
+3,A square has side length 8 units. What is the area?,64|64 square units,100,N,,Area counts the unit squares covering the surface. Multiply length by width: 8 x 8 = 64 square units.,
+4,Each sides of a Square is 3 cm long. What is the perimeter of this square?,12|12 cm|12cm|12 centimeters,100,N,,Perimeter is the total distance around the boundary: 3 + 3 + 3 + 3 = 12 cm. Count every side once.,
+5,The perimeter of a triangle is 34 cm. Two known side lengths are: 8 cm and 14 cm. What is the length of the missing side?,12|12 cm|12cm|12 centimeters,100,N,,Known sides total 8 + 14 = 22 cm. The missing side is 34 - 22 = 12 cm. Check: 22 + 12 = 34.,
+6,A square has area = 16 square units. What is the length of each side of this square?,4|4 units,100,N,,"4 x 4 = 16, so each side is 4 units.",
+7,"A triangle has sides: 5 cm, 6 cm, 7 cm. What is the perimeter?",18|18 cm|18cm|18 centimeters,100,N,,Perimeter is the total distance around the boundary: 5 + 6 + 7 = 18 cm. Count every side once.,
+8,A rectangle has perimeter 32 m. One side is 11 m. What is the length of each of the other two sides?,5|5 m|5m|5 meters,100,N,,A rectangle has two equal pairs. Half its perimeter is 32 divided by 2 = 16 m. The other side is 16 - 11 = 5 m. Check: 2 x (11 + 5) = 32.,
+9,"A rectangle has: length = 10 units, area = 50 square units. What is the width?",5|5 units,100,N,,Divide area by the known side: 50 divided by 10 = 5 units. Check: 10 x 5 = 50. A side length uses linear units.,
+10,A square has sides of 7 m. What is its perimeter?,28|28 m|28m|28 meters,100,N,,Perimeter is the total distance around the boundary: 7 + 7 + 7 + 7 = 28 m. Count every side once.,
+11,Challenge: A rectangle has perimeter 34 cm and length 11 cm. What is its width in centimetres?,6,180,N,,Length plus width is 34 ÷ 2 = 17. Width: 17 - 11 = 6.,https://media.ktoinfinity.com/images/unit-quiz-images/Grade%203/Unit%2011/UQ-G3U11Q11.webp
+12,Challenge: A square and a rectangle have the same perimeter. The square's side is 6 m. The rectangle's length is 8 m. What is its width in metres?,4,180,N,,"The perimeter is 24 m. Half is 12 m, so the width is 12 - 8 = 4 m.",
+13,Challenge: A triangular garden has perimeter 40 m. Two equal sides are 13 m each. What is the third side in metres?,14,180,N,,40 - 13 - 13 = 14 m.,https://media.ktoinfinity.com/images/unit-quiz-images/Grade%203/Unit%2011/UQ-G3U11Q13.webp
+14,Challenge: A rectangular garden is 9 m long and 6 m wide. A 3 m opening is left in its fence. How many metres of fencing are needed?,27,180,N,,Full perimeter: 2 × (9 + 6) = 30 m. Subtract the 3 m opening to get 27 m.,
+15,Challenge: A rectangle has area 42 square centimetres and width 6 cm. What is its perimeter in centimetres?,26,180,N,,Length: 42 ÷ 6 = 7 cm. Perimeter: 2 × (7 + 6) = 26 cm.,

@@ -1,0 +1,16 @@
+Question ID,Question Choices,Question Answers,Question Time,Hints Allowed,Hints,Solution,image
+1,Select. A relation assigns each input exactly one output. Is it a function? ~~Yes | No~~,Yes,70,N,,"A function assigns exactly one output to every input in its domain. The stated relation meets that definition, so Yes.",
+2,Which equation defines y as a function of x: y = 2x + 3 or x = y^2?,y=2x+3|y = 2x + 3|first|the first equation,70,N,,"y = 2x + 3 assigns one y to each real x. For x = y^2, choosing x = 1 gives y = 1 and y = -1, two outputs for one input. Therefore choose the first equation.",
+3,"What is the domain of the points (-2, 1), (0, 4), and (3, 5)? Enter the values in increasing order.","-2, 0, 3",70,N,,"The domain consists of x-coordinates. Collect each distinct value once and sort: -2, 0, 3.",
+4,"Select. Does the set {(1, 2), (2, 3), (3, 2)} represent a function? ~~Yes | No~~",Yes,70,N,,"Group the pairs by input: 1 maps to 2; 2 maps to 3; 3 maps to 2. Every input has one output, so Yes. Sharing an output is allowed.",
+5,A continuous function rises until x = 2 and then falls. What kind of relative extremum occurs at x = 2?,maximum|relative maximum|local maximum,70,N,,Increasing before and decreasing after the stated input makes a local peak. Continuity ensures the value at the turning point matches that behavior. Thus it is a relative maximum.,
+6,A model has y-intercept 50. What is the model's output when x = 0?,50,70,N,,"The y-intercept is the graph point where x = 0. Its given output coordinate is 50, so the model output at zero is 50.",
+7,"If a one-to-one function f sends 3 to 8, what does f inverse send 8 to?",3,70,N,,"f sends 3 to 8. Its inverse reverses that pair, so it sends 8 to 3.",
+8,"A graph of p contains the point (-2, 6). What is p(-2)?",6,70,N,,"The point (-2, 6) records input -2 and output 6. Function notation at that input therefore gives 6.",
+9,A function sends x to x^2 - 4. Write its equation using h.,h(x)=x^2-4|h(x) = x^2 - 4|h(x)=x²-4,70,N,,The input is x and the output is named h(x). The stated rule becomes h(x) = x^2 - 4.,
+10,"Select. A graph has outputs from -2 up to 9, but does not include 9. Is 9 in the range? ~~Yes | No~~",No,70,N,,"The range contains outputs that are actually attained. The stated upper endpoint is excluded, so it is not in the range: No.",worksheet-images/Grade 9/G9Unit 8/G9U8W3/WS-G9U8W3Q6I1.png
+11,"Challenge: For f(x) = x^2 - 3x, find [f(5) - f(1)]/(5 - 1).",3,240,N,,f(5) = 10 and f(1) = -2. The average rate is 12/4 = 3.,
+12,"Challenge: For f(x) = (x + 1)/(x - 4), which real input is excluded from its domain?",4,240,N,,"The denominator vanishes at x = 4, which must be excluded.",
+13,Challenge: Let f(x) = 2x - 5 and g(x) = x^2. Find g(f(-2)).,81,240,N,,f(-2) = -9; g(-9) = 81.,
+14,Challenge: A one-to-one function f has f(3) = 11 and f(7) = 19. Find f^-1(19) - f^-1(11).,4,240,N,,The inverse sends 19 to 7 and 11 to 3. Difference: 4.,
+15,"Challenge: For f(x) = x^2 on -2 ≤ x ≤ 3, what is the greatest value in its range?",9,240,N,,The farthest permitted input from zero is 3. Its square is 9.,

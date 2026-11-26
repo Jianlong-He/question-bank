@@ -1,0 +1,16 @@
+Question ID,Question Choices,Question Answers,Question Time,Hints Allowed,Hints,Solution,image
+1,Select which of the following is the best estimate for the mass of a regular wooden pencil?: ~~5-grams | 5-kilograms~~,5-grams,300,N,,A wooden pencil is a small light object; 5 kilograms is the mass of a heavy load Therefore choose 5 grams.,
+2,Select which is closest to the volume of a milk carton?: ~~1-liter | 1-milliliter~~,1-liter,300,N,,The pictured milk carton holds about a litre; a millilitre is only a tiny quantity Therefore choose 1 liter.,worksheet-images/Grade 4/G4Unit 14/G4U14W2/WS-G4U14W2Q1I1.jpg
+3,Select the most reasonable unit to measure the length of a smartphone: ~~Centimeters | Meters | Kilometers~~,Centimeters,300,N,,A smartphone is a small handheld object Therefore choose Centimeters.,
+4,Select which unit of time provides the most reasonable estimate for how long it takes to tie your shoelaces: ~~Seconds | Hours | Days~~,Seconds,600,N,,"Tying laces takes a short interval, usually tens of seconds; hours or days are too long.",
+5,Fill: 5 kilograms equal to ___  grams.,5000,300,N,,Multiply by the conversion factor: 5 x 1000 = 5000 g. Check by dividing by 1000.,
+6,Fill: 5 liters equal to ___   milliliters Use US customary units where applicable.,5000,300,N,,Multiply by the conversion factor: 5 x 1000 = 5000 mL. Check by dividing by 1000.,
+7,Fill: 3 kilometers = ____ meters = ___ centimeters,"3000,300000",300,N,,1 km = 1000 m and 1 m = 100 cm. Thus 3 km = 3 x 1000 = 3000 m; then 3000 x 100 = 300000 cm.,
+8,Fill:3 minutes = ___ seconds,180,300,N,,Multiply by the conversion factor: 3 x 60 = 180 seconds. Check by dividing by 60.,
+9,Fill: Sarah bought a notebook that cost 30 cents. She paid with a loonie ( 1 dollar). How much change did Sarah receive? ___ cents,70,600,N,,Work in cents: payment 100 cents minus cost 30 cents = 70 cents change. Check: 30 + 70 = 100.,
+10,"Emma dropped off two boxes to be shipped. One box weighed 3 kilograms, and the other box weighed 850 grams. What is the total weight of both boxes in grams?",3850|3850 grams,300,N,,Convert first: 3 x 1000 = 3000 grams. Add the remaining 850: 3000 + 850 = 3850 grams.,
+11,Challenge: A 3 L jug loses 450 mL. The rest is shared equally among 5 bottles. How many millilitres go in each bottle?,510,180,N,,(3000 - 450) ÷ 5 = 2550 ÷ 5 = 510 mL.,
+12,Challenge: A parcel weighs 2 kg 350 g. Another weighs 875 g less. What is their combined mass in grams?,3825,180,N,,The second is 2350 - 875 = 1475 g. Total: 2350 + 1475 = 3825 g.,
+13,Challenge: A 5 m rope is cut into as many full 65 cm pieces as possible. How many centimetres are left over?,45,180,N,,5 m = 500 cm. Seven pieces use 455 cm; 45 cm remain.,
+14,"Challenge: A journey starts at 10:45 a.m., lasts 2 hours 35 minutes and includes an additional 20-minute stop. When does it end? Write h:mm p.m.",1:40 p.m.,180,N,,Total time is 2 hours 55 minutes. Adding it to 10:45 a.m. gives 1:40 p.m.,
+15,Challenge: You buy 3 notebooks at 2 dollars 75 cents each and pay 10 dollars. How many cents change do you receive?,175,180,N,,Cost: 3 × 275 = 825 cents. Change: 1000 - 825 = 175 cents.,

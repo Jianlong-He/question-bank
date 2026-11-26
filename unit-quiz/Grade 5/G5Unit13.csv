@@ -1,0 +1,16 @@
+Question ID,Question Choices,Question Answers,Question Time,Hints Allowed,Hints,Solution,image
+1,What is (9 - 2) x 4?,28,80,N,,Evaluate the brackets first:9−2=7. Then 7×4=28.,
+2,"Column A: 2, 4, 6, 8, 10. Column B: made by the rule ""multiply by 3 and add 2"". What are the 3rd and 4th terms of column B?","20, 26",80,N,,"Third inputA=6 givesB=3×6+2=20. Fourth inputA=8 givesB=3×8+2=26. Full outputs:8,14,20,26,32.",worksheet-images/Grade 5/G5Unit 13/G5U13W2/WS-G5U13W2Q1I1.png
+3,Select True or False. 3 x (5 + 4) equals 3 x 5 + 4 ~~True | False~~,False,100,N,,"Left:3×(5+4)=3×9=27. Right:3×5+4=15+4=19. Since 27≠19, the equality is False.",
+4,"Column A: 2, 4, 6, 8, 10. Column B: made by the rule ""multiply by 3 and add 2"". What is the 5th ordered pair?  Fill  in the value (__, __)","10, 32",80,N,,"Fifth inputA=10. ApplyB=3 A+2:3×10+2=32. Write input first, output second:(10,32).",worksheet-images/Grade 5/G5Unit 13/G5U13W2/WS-G5U13W2Q2I1.png
+5,What is 17 - 2 x ( 24 - 17)?,3,120,N,,Brackets:24−17=7. Multiply:2×7=14. Subtract:17−14=3.,
+6,"Column A: 1, 3, 9, 27, 81. Column B: 2, 6, 18, 54, 162. ""To get from each term in Column A to Column B, multiply by 3 and subtract 1"". Is this statement True or False?",False|false,100,N,,"The proposed paired rule 3 A−1 works atA=1 but fails atA=3:3×3−1=8, while B=6. One counterexample makes it False. All listed pairs actually satisfyB=2 A.",worksheet-images/Grade 5/G5Unit 13/G5U13W2/WS-G5U13W2Q4I1.png
+7,Write the following as expression: 24 minus the sum of 7 + 9,24-(7+9),120,N,,"The whole sum 7+9 is subtracted from 24, so use 24−(7+9). The brackets keep the sum together; its value is 24−16=8.",
+8,"Column A:1,3,9,27,81. Column B:2,6,18,54,162. Is B larger than A in every listed row? Write True or False.",True|true,120,N,,"For each listed pair B=2 A, and every listed A is positive. Thus 2>1,6>3,18>9,54>27,162>81. B is larger in every listed row:True.",worksheet-images/Grade 5/G5Unit 13/G5U13W2/WS-G5U13W2Q5I1.png
+9,Write the following as expression: 450 divided by the difference of 40 and 26,450/(40-26),200,N,,"The entire difference 40−26 is the divisor. Write 450/(40−26). The divisor is 14, so the value is 450/14=225/7; the question requests the expression.",
+10,"Column A: 5, 5, 5, 5, 5. Column B: 7, 8, 9, 11, 15. Column A pattern: multiply by __, Column B pattern: mutiply by __ and subtract __","1, 2, 6",120,N,,"1, 2, 6",worksheet-images/Grade 5/G5Unit 13/G5U13W2/WS-G5U13W2Q6I1.png
+11,Challenge: Evaluate 96 ÷ (4 + 8) + 3 × (11 - 5).,26,180,N,,96 ÷ 12 + 3 × 6 = 8 + 18 = 26.,
+12,Challenge: Pattern A starts at 2 and adds 3 each term. Pattern B starts at 5 and adds 6 each term. What is B minus A at the fifth term?,15,180,N,,Fifth terms: A = 14 and B = 29. Difference: 15.,
+13,"Challenge: A machine multiplies its input by 4, then subtracts 7. Its output is 29. What was the input?",9,180,N,,Reverse the rule: (29 + 7) ÷ 4 = 9.,
+14,"Challenge: Write parentheses around one pair of adjacent numbers in 8 + 4 × 3 - 2 to make the result 34. Which two numbers go inside? Answer in order, separated by a comma.","8, 4",180,N,,(8 + 4) × 3 - 2 = 12 × 3 - 2 = 34.,
+15,"Challenge: A club buys 6 packs of 18 stickers, keeps 12 stickers and shares the rest among 8 children. How many stickers does each child receive?",12,180,N,,(6 × 18 - 12) ÷ 8 = 96 ÷ 8 = 12.,

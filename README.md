@@ -16,6 +16,9 @@ unit-tests/
   Grade 7/G7Unit6.csv
   enrichment/number-theory 1/U1modular-arithmetic/E-NT1U1T1.csv
   catalog/catalog.json
+unit-quiz/
+  Grade 7/G7Unit6.csv
+  catalog.json
 image-question-correspondence.json
 worksheet-video-correspondence.json
 data/curriculum.json
@@ -48,6 +51,8 @@ Counts as of 2026-10-11:
 
 There are also **138 unit-test CSVs containing 1,587 questions**, indexed by `unit-tests/catalog/catalog.json`. Enrichment tests currently cover Number Theory 1 units 1 and 2.
 
+The **136 unit quizzes** in [`unit-quiz/`](unit-quiz/) cover every school-grade unit in Grades 1–12. Each has 15 questions: 10 drawn from the unit's regular worksheets followed by 5 newly authored challenges. The collection contains **2,040 questions, including 680 challenges**, with answer keys and worked solutions. 52 challenges across 32 unit quizzes include hosted diagrams organized by grade and unit. See the [quiz guide](unit-quiz/README.md) for sources and regeneration.
+
 ## File and folder naming
 
 | Content | Convention | Example |
@@ -55,6 +60,7 @@ There are also **138 unit-test CSVs containing 1,587 questions**, indexed by `un
 | Grade worksheet folder | `worksheets/Grade <G>/G<G>Unit <U>/` | `worksheets/Grade 7/G7Unit 6/` |
 | Grade worksheet | `G<G>U<U>W<W>[variant].csv` | `G7U6W1.csv` |
 | Grade unit test | `unit-tests/Grade <G>/G<G>Unit<U>.csv` | `unit-tests/Grade 7/G7Unit6.csv` |
+| Grade unit quiz | `unit-quiz/Grade <G>/G<G>Unit<U>.csv` | `unit-quiz/Grade 7/G7Unit6.csv` |
 | Enrichment worksheet | `E-<course>U<U>W<W>[variant].csv` | `E-NT1U3W4.csv` |
 | Enrichment unit test | `E-<course>U<U>T<T>.csv` | `E-NT1U1T2.csv` |
 
@@ -94,6 +100,8 @@ Use a proper CSV reader/writer. Quote fields containing commas, quotes, or line 
 
 CSV `image` paths are relative to the external image root, without a leading `images/`. CSV `video` paths are relative to **`https://media.ktoinfinity.com/videos/sample-solution-videos/`**, without a leading `videos/` or `sample-solution-videos/`. Preserve spaces in stored paths and URL-encode each path segment when building a playback URL. Correspondence JSON media paths retain their historical `images/` and `videos/` prefixes; they do not require files in this checkout. Blank cells mean no linked asset. Multiple videos may use ` | `; both media columns also support a JSON array of strings inside one properly quoted CSV cell.
 
+Unit quiz diagrams use absolute HTTPS URLs under `https://media.ktoinfinity.com/images/unit-quiz-images/`, with spaces encoded as `%20`. Local image copies are not required; the drawing script can recreate them in `unit-quiz/images/Grade <G>/Unit <U>/` when needed. Other quiz image references still use the external image root. See the [quiz guide](unit-quiz/README.md) for the per-grade diagram list and regeneration instructions.
+
 For example, a decoded `image` cell may contain:
 
 ```text
@@ -123,6 +131,7 @@ Find worksheet video links in `worksheet-video-correspondence.json`, then resolv
 node --test scripts/validate.test.mjs
 node scripts/validate.mjs
 python3 scripts/generate_unit_test_catalog.py --check
+python3 scripts/generate_unit_quizzes.py --check
 ```
 
 These commands run validator regression tests, validate the content, and check the generated test catalog. Content validation checks question syntax, naming, row widths, media path formatting, and correspondence source CSVs. It reads correspondence JSON files from the repository root. It does not require local media copies, contact the media host, verify remote asset availability, or prove mathematical correctness. The legacy media generators require their local production assets and manifests; they are not part of this hosted-media CI check.

@@ -19,3 +19,4 @@ jobs:
       # on their own - questionCount and totalTimeSeconds - are invisible in a
       # CSV diff. Fail here rather than ship a launcher with the wrong timer.
       - run: python3 scripts/generate_unit_test_catalog.py --check
+      - run: python3 scripts/generate_unit_quizzes.py --check

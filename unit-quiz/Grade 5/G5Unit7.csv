@@ -1,0 +1,16 @@
+Question ID,Question Choices,Question Answers,Question Time,Hints Allowed,Hints,Solution,image
+1,Which multiplication matches the division 6 / 3 = 2?,B|b,240,N,,"6 ÷ 3 = 2 means 2 × 3 = 6, choice B. A and C show division rather than the requested multiplication.",worksheet-images/Grade 5/G5Unit 7/G5U7W1/WS-G5U7W1Q1I1.png
+2,Fill in the blanks above,"3, 3, 24",240,N,,"1/8 ÷3 =1/8 ×1/3 =1/(8×3)=1/24. Missing denominators in order:3,3,24.",worksheet-images/Grade 5/G5Unit 7/G5U7W2/WS-G5U7W2Q1I1.png
+3,Select True or False of the above statement: ~~TRUE | FALSE~~,TRUE,240,N,,"5 ÷1/3 =5×3=15. Both sides of the figure equal 15, so TRUE.",worksheet-images/Grade 5/G5Unit 7/G5U7W3/WS-G5U7W3Q1I1.png
+4,Write the above division expression as a fraction.,5/6,240,N,,The figure shows 5 ÷ 6. Write dividend over divisor: 5/6.,worksheet-images/Grade 5/G5Unit 7/G5U7W1/WS-G5U7W1Q3I1.png
+5,Select True or False. Dividing a fraction by a whole number makes the fraction smaller. ~~TRUE | FALSE~~,FALSE,240,N,,"The statement is not always true. Dividing a positive fraction by 1 leaves it unchanged, for example 1/5 ÷1=1/5. Dividing by 0 is undefined. It becomes smaller when the positive whole divisor is greater than 1.",
+6,Fill in the blank above,"4,24",240,N,,"6 ÷1/4=6×4=24. Missing multiplier/result:4,24.",worksheet-images/Grade 5/G5Unit 7/G5U7W3/WS-G5U7W3Q3I1.png
+7,Which of the above is larger?,A|a,240,N,,Both expressions divide the same positive 18 by positive divisors. The smaller divisor gives the larger quotient. A = 6; B = 9/2; A > B.,worksheet-images/Grade 5/G5Unit 7/G5U7W1/WS-G5U7W1Q5I1.png
+8,What is (1/5) / 6?,1/30,240,N,,1/5 ÷ 6 = (1/5) × (1/6) = 1/30 = 1/30. Check: 1/30 × 6 = 1/5.,worksheet-images/Grade 5/G5Unit 7/G5U7W2/WS-G5U7W2Q5I1.png
+9,Which equation matches 7 whole squares split into sixths?,B|b,240,N,,Seven wholes each have 6 sixths:7 ÷1/6=7×6=42. Choice B represents counting sixths.,worksheet-images/Grade 5/G5Unit 7/G5U7W3/WS-G5U7W3Q5I1.png
+10,"Which expression means ""divide by 6""?",B|b,360,N,,Dividing by 6 multiplies by reciprocal 1/6. Choose B; dividing by 1/6 would multiply by 6.,worksheet-images/Grade 5/G5Unit 7/G5U7W1/WS-G5U7W1Q8I1.png
+11,Challenge: A 5 m ribbon loses 1 m. The remainder is cut into 1/3 m pieces. How many pieces are made?,12,180,N,,(5 - 1) ÷ (1/3) = 4 × 3 = 12.,
+12,Challenge: Three children share 1/2 of a cake equally. Each share is then split into 2 equal pieces. What fraction of the original cake is one final piece?,1/12,180,N,,(1/2) ÷ 3 ÷ 2 = 1/12.,
+13,Challenge: Four litres of juice fill cups holding 1/8 L each. Six cups are served. How many full cups of juice remain?,26,180,N,,4 ÷ (1/8) = 32 cups. 32 - 6 = 26.,
+14,Challenge: Find x: x ÷ (1/5) = 35.,7,180,N,,Dividing by 1/5 multiplies by 5. Thus 5x = 35 and x = 7.,
+15,Challenge: One third of a kilogram of spice is shared equally among 4 jars. What fraction of a kilogram is in 3 jars?,1/4,180,N,,Each jar has 1/12 kg. Three jars have 3/12 = 1/4 kg.,

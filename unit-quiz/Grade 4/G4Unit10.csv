@@ -1,0 +1,16 @@
+Question ID,Question Choices,Question Answers,Question Time,Hints Allowed,Hints,Solution,image
+1,Select which point is represented  on the number line (as a fraction): ~~6/10 | 9/10 | 7/10 | 7/100~~,7/10,600,N,,"The labeled interval gives tick spacing 0.1. Starting at 0, the point is 7 intervals to the right: 0 + 7 x 0.1 = 0.7. This is 7/10 or 7/10. Compare all choices; only 7/10 equals that point.",worksheet-images/Grade 4/G4Unit 10/G4U10W1/WS-G4U10W1Q1I1.jpg
+2,Convert the fraction to a decimal: 6/10 =,0.6,600,N,,0 + 6/10 = 0 + 60/100. Each 1/100 has value 0.01. The decimal is 0.6. Keep zero placeholders where a place has no units. Check: (0.6 - 0) x 10 = 6.,
+3,Write the decimal form of: four ones and seven tenths,4.7,600,N,,The whole-number contribution is 4. The fractional contribution is 7/10 = 0.7. Add: 4 + 0.7 = 4.7. Preserve zero placeholders.,
+4,Where is the point on the number line? (Write the decimal value),0.7,600,N,,"The labeled interval gives tick spacing 0.1. Starting at 0, the point is 7 intervals to the right: 0 + 7 x 0.1 = 0.7. This is 7/10 or 7/10.",worksheet-images/Grade 4/G4Unit 10/G4U10W4/WS-G4U10W4Q1I1.jpg
+5,Select how we can write 42 tenths as a decimal?: ~~4.2 | 0.42 | 42~~,4.2,600,N,,The whole-number contribution is 0. The fractional contribution is 42/10 = 4.2. Add: 0 + 4.2 = 4.2. Preserve zero placeholders.,
+6,Convert 85/100 into a decimal,0.85,600,N,,0 + 85/100 = 0 + 85/100. Each 1/100 has value 0.01. The decimal is 0.85. Keep zero placeholders where a place has no units. Check: (0.85 - 0) x 100 = 85.,
+7,"Compare: 0.46 _____ 0.39.(Use < , >, or =)",>,600,N,,"Write both values with hundredths: 0.46 and 0.39. Compare matching places from left to right. As hundredths, 46 > 39, so 0.46 > 0.39. Trailing zeros do not change either value.",
+8,What mixed number does the shaded area represent?,3  3/10,600,N,,Each complete grid represents one whole. There are 3 completely shaded grids and 3 shaded parts out of 10 in the last grid. The amount is 3 + 3/10 = 3 3/10.,worksheet-images/Grade 4/G4Unit 10/G4U10W1/WS-G4U10W1Q6I1.jpg
+9,Write the decimal equivalent of 12 9/100.,12.09,600,N,,12 + 9/100 = 12 + 9/100. Each 1/100 has value 0.01. The decimal is 12.09. Keep zero placeholders where a place has no units. Check: (12.09 - 12) x 100 = 9.,
+10,"A number has 5 hundreds, 2 ones, and 14 hundredths. Write the number in decimal form.",502.14,600,N,,The whole-number contribution is 502. The fractional contribution is 14/100 = 0.14. Add: 502 + 0.14 = 502.14. Preserve zero placeholders.,
+11,"Challenge: A number has 3 ones, 14 tenths and 8 hundredths. Write it as a decimal.",4.48,180,N,,3 + 1.4 + 0.08 = 4.48.,
+12,Challenge: What decimal is exactly halfway between 0.46 and 0.54?,0.5,180,N,,There are 8 hundredths between them. Add 4 hundredths to 0.46 to get 0.50.,
+13,"Challenge: Use 2, 5 and 7 once each to make the greatest number less than 6, with one digit before and two after the decimal point.",5.72,180,N,,"Use 5 as the whole-number digit, then 7 tenths and 2 hundredths.",
+14,Challenge: A runner travels 65/100 km and then 3/10 km. How much farther is needed for 1 km? Give a decimal in kilometres.,0.05,180,N,,65/100 + 30/100 = 95/100. The gap is 5/100 = 0.05 km.,
+15,Challenge: How many hundredths must be added to 2.87 to make 3.2?,33,180,N,,"3.20 - 2.87 = 0.33, or 33 hundredths.",

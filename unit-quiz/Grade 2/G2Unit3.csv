@@ -1,0 +1,16 @@
+Question ID,Question Choices,Question Answers,Question Time,Hints Allowed,Hints,Solution,image
+1,What is 24 + 13 ?,37,300,N,,Add tens: 20 + 10 = 30. Add ones: 4 + 3 = 7. Combine: 24 + 13 = 30 + 7 = 37.,
+2,What is 87 - 3?,84,300,N,,"87 is 8 tens and 7 ones. Subtract 3 ones: 7 - 3 = 4. Keep the 8 tens, giving 84.",
+3,Find the missing number: __ + 3 = 36,33,300,N,,Undo adding 3: 36 - 3 = 33. Check: 33 + 3 = 36.,
+4,Jess has 6 apples. She buys 8 more apples at the store. How many apples does Jess have in total?,14,300,N,,Buying more apples means add: 6+8 = 14. Jess has 14 apples.,
+5,Sarah has 5 stickers. Her friend gives her 2 more stickers. Then she buys 8 additional stickers at the store. How many stickers does Sarah have in total?,15,600,N,,Add the first gift: 5+2 = 7. Add the purchase: 7+8 = 15 stickers.,
+6,What is 45 + 27?,72,300,N,,Add ones: 5 + 7 = 12 = 1 ten + 2 ones. Add tens: 4 + 2 + 1 = 7 tens. The total is 72.,worksheet-images/Grade 2/G2Unit 3/G2U3W1/WS-G2U3W1Q6I1.jpg
+7,What is 65 - 12,53,300,N,,Subtract ones: 5 - 2 = 3. Subtract tens: 6 - 1 = 5. The result is 53.,
+8,Find the missing number: 45  - __ =  33,12,300,N,,Find how much was removed: 45 - 33 = 12. Check: 45 - 12 = 33.,
+9,Nick has 48 stickers. Tom has 2 fewer stickers than Nick. How many stickers does Tom have?,46,600,N,,"Tom has 2 fewer than Nick, so 48-2 = 46 stickers.",
+10,A baker is making a batch of cookies. He decorated 24 cookies with red icing. He decorated 11 cookies with blue icing. He still has 12 cookies left to decorate. How many cookies did the baker have to start with?,47,600,N,,Count all three parts: 24+11 = 35 decorated cookies; 35+12 = 47 cookies in the original batch.,
+11,"Challenge: A jar had some beads. After 28 were added and 19 were removed, it held 63. How many were there at first?",54,180,N,,Work backward: 63 + 19 - 28 = 54.,
+12,Challenge: Find the missing number: 47 + __ = 92 - 18.,27,180,N,,"92 - 18 = 74, so the missing number is 74 - 47 = 27.",
+13,Challenge: Lia has 36 cards. Omar has 8 fewer. How many more cards do they need altogether to have 80?,16,180,N,,Omar has 28; together they have 64. They need 80 - 64 = 16.,
+14,Challenge: A shop had 95 pencils. It sold 27 in the morning and some in the afternoon. There are 38 left. How many were sold in the afternoon?,30,180,N,,After the morning there were 95 - 27 = 68; 68 - 38 = 30 were sold later.,
+15,Challenge: Mina has 42 tokens and Jo has 28. Mina gives Jo 7 tokens. How many tokens does Mina now have more than Jo?,0,180,N,,Mina has 42 - 7 = 35 and Jo has 28 + 7 = 35. The difference is 0.,

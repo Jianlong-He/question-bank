@@ -16,11 +16,11 @@
  *   unit-tests/catalog/catalog.json
  *     - every entry has grade, unit, file; the file exists
  *     - questionCount matches the CSV's question count
- *   every CSV under worksheets/ and unit-tests/
+ *   every CSV under worksheets/, unit-tests/ and unit-quiz/
  *     - has the core question headers, with optional image/video columns
  *     - follows current grade/enrichment CSV naming conventions
  *     - has consistent row widths and unique question IDs
- *     - image/video cells contain valid relative paths for externally hosted media
+ *     - media cells contain valid relative paths or approved quiz image URLs
  *     - every row has a Question ID, a question and an answer
  *     - a `Choices: A) … | B) …` question's answer letter exists, and every
  *       piece of the list opens with its own letter
@@ -54,7 +54,8 @@ function walk(dir, out = []) {
 }
 const worksheetFiles = new Set(walk(join(root, "worksheets")));
 const unitTestFiles = new Set(walk(join(root, "unit-tests")));
-const allFiles = new Set([...worksheetFiles, ...unitTestFiles]);
+const unitQuizFiles = new Set(walk(join(root, "unit-quiz")));
+const allFiles = new Set([...worksheetFiles, ...unitTestFiles, ...unitQuizFiles]);
 
 // ---------------------------------------------------------------- CSV
 function parseCsv(text) {
@@ -79,8 +80,7 @@ const HEADER = {
   answers: ["Question Answers", "Question Answer", "QuestionAnswers", "QuestionAnswer"],
 };
 
-// Media lives outside this checkout. Validate object paths without requiring
-// local copies or making thousands of network requests during content CI.
+// Most media lives outside this checkout. Quiz-local images are checked below.
 function checkMediaPath(media, folder, where, prefixed = false) {
   const path = typeof media === 'string' && prefixed && media.startsWith(`${folder}/`)
     ? media.slice(folder.length + 1) : media;
@@ -215,6 +215,7 @@ function checkCsv(rel) {
   for (const k of ["id", "choices", "answers"]) if (!(k in col)) err(`${rel}: header lacks "${HEADER[k][0]}" (found: ${header.join(" | ")})`);
   if (!("choices" in col) || !("answers" in col)) return 0;
   const ids = new Set();
+  let challenges = 0;
   for (let n = 1; n < rows.length; n++) {
     const r = rows[n], line = n + 1;
     if (r.length !== header.length) err(`${rel}:${line}: ${r.length} fields; header has ${header.length}`);
@@ -222,6 +223,12 @@ function checkCsv(rel) {
     if (!id) warn(`${rel}:${line}: no Question ID (the app falls back to row order)`);
     if (ids.has(id)) err(`${rel}:${line}: duplicate Question ID ${id}`);
     ids.add(id);
+    if (rel.startsWith('unit-quiz/')) {
+      const challenge = q.startsWith('Challenge: ');
+      if (challenge) challenges++;
+      if (id !== String(n)) err(`${rel}:${line}: quiz IDs must run from 1 to 15 in order`);
+      if (challenge !== (n >= 11)) err(`${rel}:${line}: quiz questions 11–15 must be challenges`);
+    }
     for (const [column, folder] of [['image', 'images'], ['video', 'videos']]) {
       const value = (r[header.indexOf(column)] ?? '').trim();
       if (!value) continue;
@@ -230,7 +237,22 @@ function checkCsv(rel) {
       catch { err(`${rel}:${line}: invalid JSON in ${column}`); continue; }
       if (!Array.isArray(paths) || !paths.length) { err(`${rel}:${line}: ${column} must be a path or nonempty path array`); continue; }
       for (const media of paths) {
-        checkMediaPath(media, folder, `${rel}:${line}: ${column}`);
+        const where = `${rel}:${line}: ${column}`;
+        if (rel.startsWith('unit-quiz/') && column === 'image'
+            && typeof media === 'string'
+            && media.startsWith('https://media.ktoinfinity.com/images/unit-quiz-images/')) {
+          if (!/^https:\/\/media\.ktoinfinity\.com\/images\/unit-quiz-images\/Grade%20(\d+)\/Unit%20(\d+)\/UQ-G\1U\2Q\d+\.webp$/.test(media))
+            err(`${where}: invalid hosted quiz image URL: ${media}`);
+        } else if (rel.startsWith('unit-quiz/') && column === 'image'
+            && typeof media === 'string' && media.startsWith('images/')) {
+          const before = errors.length;
+          checkMediaPath(media, folder, where, true);
+          if (errors.length === before) {
+            const local = join(root, 'unit-quiz', media);
+            if (!existsSync(local) || !statSync(local).isFile())
+              err(`${where}: missing quiz image: ${media}`);
+          }
+        } else checkMediaPath(media, folder, where);
       }
     }
     if (!q) { err(`${rel}:${line} (Q${id}): empty Question Choices`); continue; }
@@ -257,6 +279,8 @@ function checkCsv(rel) {
       }
     }
   }
+  if (rel.startsWith('unit-quiz/') && (ids.size !== 15 || challenges !== 5))
+    err(`${rel}: expected 15 questions including exactly 5 challenges`);
   return ids.size;
 }
 

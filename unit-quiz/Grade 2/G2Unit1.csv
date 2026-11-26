@@ -1,0 +1,16 @@
+Question ID,Question Choices,Question Answers,Question Time,Hints Allowed,Hints,Solution,image
+1,Fill: 5 + 6 = __,11,300,N,,"Make ten: split 6 into 5 and 1. Then 5 + 5 = 10, and 10 + 1 = 11.",
+2,Select which choice adds the number of stars: ~~5+5+5 | 5+4+5 | 3+3+3+3~~,5+5+5,300,N,,There are 3 columns with 5 stars in each. Add the columns: 5 + 5 + 5 = 15 stars.,worksheet-images/Grade 2/G2Unit 1/G2U1W2/WS-G2U1W2Q1I1.jpg
+3,Fill: 12 - 4 = __,8,300,N,,"Remove 2 from 12 to reach 10, then remove the other 2. Thus 12 - 4 = 8.",
+4,Lizzy has 16 cookies. She gives away 6 cookies to her friends. How many cookies does she have left?,10,300,N,,Subtract the cookies taken away: 16 - 6 = 10 cookies remain.,
+5,Fill: 6 + 9 = __,15,300,N,,"Split 6 into 1 and 5. Then 9 + 1 = 10, and 10 + 5 = 15.",
+6,Select all choices that give the number of stars: ~~2+2+2+2 | 4+4+4 | 4+4~~,"2+2+2+2,4+4",300,N,,Four rows of two give 2 + 2 + 2 + 2 = 8. Two columns of four give 4 + 4 = 8. Both describe the same 8 stars.,worksheet-images/Grade 2/G2Unit 1/G2U1W2/WS-G2U1W2Q4I1.jpg
+7,Fill:20 - 5 - 3 = __,12,300,N,,"Work from left to right: 20 - 5 = 15, then 15 - 3 = 12.",
+8,Fill: 15 + __ = 18,3,300,N,,The missing amount is 18 - 15 = 3. Check: 15 + 3 = 18.,
+9,Fill: 8 + 8 =__,16,300,N,,"Split one 8 into 2 and 6. Then 8 + 2 = 10, and 10 + 6 = 16.",
+10,Fill: Find the total number of apples in two ways. First way  (adding by rows)  3 + ___ + ___=__. Second way ( adding by columns)  __ + __ + __= __,"3,3,9,3,3,3,9",300,N,,"The array has 3 rows of 3 and 3 columns of 3. In either direction, 3 + 3 + 3 = 9 apples. Fill each group size with 3 and each total with 9.",worksheet-images/Grade 2/G2Unit 1/G2U1W2/WS-G2U1W2Q6I1.jpg
+11,Challenge: Some children are on a bus. Four get off and 6 get on. Now there are 17. How many were on the bus at first?,15,180,N,,Work backward: 17 - 6 + 4 = 15.,
+12,Challenge: Find the number that makes both sides equal: 9 + __ = 18 - 2.,7,180,N,,18 - 2 = 16 and 16 - 9 = 7.,
+13,Challenge: Ava has 8 beads. Bo has 3 more than Ava. How many beads do they have together?,19,180,N,,Bo has 8 + 3 = 11; altogether 8 + 11 = 19.,
+14,Challenge: There are 20 spaces on a tray. Six hold red blocks and 7 hold blue blocks. How many spaces are empty?,7,180,N,,Occupied spaces: 6 + 7 = 13. Empty spaces: 20 - 13 = 7.,
+15,"Challenge: Lee had 16 cards. After giving away some and receiving 5, Lee has 14. How many cards did Lee give away?",7,180,N,,"Before receiving 5, Lee had 14 - 5 = 9; Lee gave away 16 - 9 = 7.",

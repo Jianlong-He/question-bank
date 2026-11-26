@@ -1,0 +1,16 @@
+Question ID,Question Choices,Question Answers,Question Time,Hints Allowed,Hints,Solution,image
+1,What is 4²?,16,50,N,,Follow the order of operations. (4)^(2)=16. Final value=16.,
+2,What is 0.3²?,0.09,50,N,,Follow the order of operations. (0.3)^(2)=0.09. Final value=0.09.,
+3,What is 45 + 5 x 9?,90,50,N,,Follow the order of operations. (5)×(9)=45; (45)+(45)=90. Final value=90.,
+4,What is 2 x 7²?,98,50,N,,Follow the order of operations. (7)^(2)=49; (2)×(49)=98. Final value=98.,
+5,Select. Is 7² the same as 7 × 2? ~~Yes | No~~,No,50,N,,First expression 7²: (7)^(2)=49. Second expression 7*2: (7)×(2)=14. Compare:49>14. Answer:No.,
+6,What is (3/4)²?,9/16,50,N,,Follow the order of operations. (3)÷(4)=0.75; (0.75)^(2)=0.5625. Final value=0.5625.,
+7,What is 7 × 7 − 16 ÷ 4?,45,50,N,,Follow the order of operations. (7)×(7)=49; (16)÷(4)=4; (49)−(4)=45. Final value=45.,
+8,What is 2 + 5 x (84/10)?,44,50,N,,Follow the order of operations. (84)÷(10)=8.4; (5)×(8.4)=42; (2)+(42)=44. Final value=44.,worksheet-images/Grade 6/G6Unit 4/G6U4W4/WS-G6U4W4Q3I1.png
+9,What is 8⁰?,1,50,N,,"Follow the order of operations. (8)^(0)=1. Final value=1. Every zero-exponent base here is nonzero, so its zeroth power equals 1.",
+10,What is 3658⁰?,1,50,N,,"Follow the order of operations. (3658)^(0)=1. Final value=1. Every zero-exponent base here is nonzero, so its zeroth power equals 1.",
+11,Challenge: Evaluate 3^3 + 48 ÷ (2^3 - 2).,35,240,N,,27 + 48 ÷ 6 = 27 + 8 = 35.,
+12,Challenge: Evaluate (5^2 - 3^2)^2 ÷ 8.,32,240,N,,(25 - 9)^2 ÷ 8 = 256 ÷ 8 = 32.,
+13,Challenge: Find the positive whole number n: 2^n + 3^2 = 41.,5,240,N,,"2^n = 32, so n = 5.",
+14,Challenge: Evaluate (1/2)^2 + (3/4) ÷ (3/2). Give a simplified fraction.,3/4,240,N,,1/4 + 1/2 = 3/4.,
+15,Challenge: Two expressions are A = 6 + 2 × 4^2 and B = (6 + 2 × 4)^2. Find B - A.,158,240,N,,A = 38 and B = 14^2 = 196. Difference: 158.,

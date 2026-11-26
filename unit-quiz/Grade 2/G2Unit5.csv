@@ -1,0 +1,16 @@
+Question ID,Question Choices,Question Answers,Question Time,Hints Allowed,Hints,Solution,image
+1,How many cents are in 2 quarters?,50|50 cents,300,N,,A quarter is 25 cents. Two quarters are 25+25 = 50 cents.,
+2,Fill: What time is it? ____ : ____,"8,00",300,N,,"The short hour hand points to 8. The long minute hand points to 12, meaning zero minutes. The time is 8:00. Fill the blanks with 8 and 00.",worksheet-images/Grade 2/G2Unit 5/G2U5W2/WS-G2U5W2Q1I1.jpg
+3,How many cents are in 3 nickels?,15|15 cents,300,N,,A nickel is 5 cents. Three nickels are 5+5+5 = 15 cents.,
+4,Fill: What time is it? ____ : ____,"1,25",300,N,,"The short hour hand is between 1 and 2, so the hour is 1. The long minute hand points to 5; count 5, 10, 15, 20, 25 minutes. The time is 1:25. Ignore the thin red second hand.",worksheet-images/Grade 2/G2Unit 5/G2U5W2/WS-G2U5W2Q2I1.jpg
+5,How many cents are in 1 quarter and 1 nickel?,30|30 cents,300,N,,Add the coin values: one quarter is 25 cents and one nickel is 5 cents. Thus 25+5 = 30 cents.,
+6,Fill: What time is it? ____ : ____,"10,50",300,N,,"The short hour hand is between 10 and 11 and has not reached 11. The long minute hand points to 10, meaning 50 minutes. The time is 10:50.",worksheet-images/Grade 2/G2Unit 5/G2U5W2/WS-G2U5W2Q4I1.jpg
+7,How many cents are there in  1 quarter and 1 dime?,35|35 cents,300,N,,One quarter is 25 cents and one dime is 10 cents. Add: 25+10 = 35 cents.,
+8,Fill: What time is it? ____ : ____,"3,55",300,N,,"The short hour hand is almost at 4 but has not reached it, so the hour is still 3. The long minute hand points to 11, meaning 55 minutes. The time is 3:55.",worksheet-images/Grade 2/G2Unit 5/G2U5W2/WS-G2U5W2Q5I1.jpg
+9,"How many cents are there in  2 quarters and 2 nickels, and 2 dimes?",80|80 cents,300,N,,"Two quarters make 50 cents, two nickels make 10 cents, and two dimes make 20 cents. Total: 50+10+20 = 80 cents.",
+10,Fill: What time is it? ____ : ____,"9,20",300,N,,"The short hour hand is between 9 and 10. The long minute hand points to 4, meaning 20 minutes. The time is 9:20.",worksheet-images/Grade 2/G2Unit 5/G2U5W2/WS-G2U5W2Q6I1.jpg
+11,Challenge: You pay 100 cents for a 35-cent pencil and a 28-cent eraser. How many cents change should you get?,37,180,N,,Cost: 35 + 28 = 63 cents. Change: 100 - 63 = 37 cents.,
+12,Challenge: You have 3 quarters and 2 dimes. A toy costs 80 cents. How many cents will remain after buying it?,15,180,N,,The coins total 75 + 20 = 95 cents. 95 - 80 = 15 cents remain.,
+13,"Challenge: At 3:35, a game begins. It lasts 20 minutes, then cleanup takes 10 minutes. When does cleanup finish? Write h:mm.",4:05,180,N,,The game ends at 3:55. Ten more minutes gives 4:05.,
+14,Challenge: A bus leaves at 9:10. You need 15 minutes to walk to the stop and must arrive 5 minutes early. When should you leave? Write h:mm.,8:50,180,N,,Arrive by 9:05; subtract 15 minutes to get 8:50.,
+15,Challenge: You have exactly 65 cents using only quarters and dimes. You have 5 coins. How many are quarters?,1,180,N,,"Five dimes give 50 cents. Replacing one dime with a quarter adds 15 cents, making 65.",

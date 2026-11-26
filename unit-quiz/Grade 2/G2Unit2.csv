@@ -1,0 +1,16 @@
+Question ID,Question Choices,Question Answers,Question Time,Hints Allowed,Hints,Solution,image
+1,"Fill: write the place values of digits in 45. Tens = __ , Ones = __","4,5",300,N,,45 = 4 tens + 5 ones = 40 + 5. The tens digit is 4 and the ones digit is 5.,
+2,Fill: 54 in expanded form:   __ + __,"50,4",300,N,,"54 has 5 tens and 4 ones, so 54 = 50 + 4. Enter 50, 4.",
+3,Fill: 4 tens = __ ones,40,300,N,,Each ten is 10 ones. Four tens are 4 × 10 = 40 ones.,
+4,"Fill: the correct symbol (>, <, or =): 5  __  3",>,300,N,,"5 is greater than 3, so 5 > 3. Enter >.",
+5,Select. Does this image show an even number of rabbits?: ~~Yes | No~~,Yes,300,N,,"The image shows 4 rabbits. They form 2 pairs with none left over, so 4 is even. Choose Yes.",worksheet-images/Grade 2/G2Unit 2/G2U2W5/WS-G2U2W5Q1I1.jpg
+6,Skip count by 5s. What number comes after 53?,58,300,N,,A jump of five adds 5. Calculate 53 + 5 = 58. The next number is 58.,
+7,Select which number has the digit 5 representing a value of 500?: ~~252 | 745 | 356 | 517~~,517,300,N,,A value of 500 means 5 hundreds. Only 517 has 5 in the hundreds place. Choose 517.,
+8,Write 'two hundred forty-three' in standard form,243,300,N,,"Two hundred is 200, forty is 40, and three is 3. Add: 200 + 40 + 3 = 243.",
+9,Fill: 4 tens +  25 ones =  ___ tens +  5 ones (Step 1 : Split 25 as 10 + 10 + 5 ),6,300,N,,25 ones = 2 tens + 5 ones. Add the 2 tens to 4 tens: 6 tens + 5 ones. The missing number is 6.,
+10,"Fill: the correct symbol (>, <, or =): 40 + 9   __   5 tens 3 ones",<,300,N,,"40 + 9 = 49, and 5 tens 3 ones = 53. Since 49 < 53, enter <.",
+11,"Challenge: A number has 3 hundreds, 12 tens and 7 ones. What is 10 less than this number?",417,180,N,,300 + 120 + 7 = 427; 427 - 10 = 417.,
+12,"Challenge: Use 0, 4 and 7 once each to make the smallest three-digit even number. What is it?",470,180,N,,"The final digit must be 0 or 4. The smallest valid choices are 470 and 704, so choose 470.",
+13,"Challenge: A three-digit number has 6 hundreds. Its tens digit is 2 less than 6, and its ones digit is 3 more than its tens digit. What is it?",647,180,N,,Tens digit: 6 - 2 = 4. Ones digit: 4 + 3 = 7. The number is 647.,
+14,Challenge: What is the greatest whole number less than 500 that has a tens digit of 8 and an odd ones digit?,489,180,N,,"Use 4 hundreds, 8 tens and the greatest odd digit, 9.",
+15,Challenge: Count by tens starting at 265. What is the first number you say that is greater than 300?,305,180,N,,"The next numbers are 275, 285, 295, 305. The first above 300 is 305.",

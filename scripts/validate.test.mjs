@@ -13,7 +13,7 @@ const video = 'Grade 1/Unit 1/count.mp4';
 
 function runFixture({ videoCell = video, imageCell = image, answer = '2',
   imageSource = source, asset = `videos/${video}`, missingManifest = false,
-  curriculumSource = source } = {}) {
+  curriculumSource = source, quizRows = null, quizAsset = null } = {}) {
   const root = mkdtempSync(join(tmpdir(), 'question-bank-validator-'));
   const write = (file, text) => {
     mkdirSync(dirname(join(root, file)), { recursive: true });
@@ -26,6 +26,11 @@ function runFixture({ videoCell = video, imageCell = image, answer = '2',
     const rows = [['Question ID', 'Question Choices', 'Question Answers', 'image', 'video'],
       ['1', 'What is 1 + 1?', answer, imageCell, videoCell]];
     write(source, rows.map(row => row.map(v => `"${v.replaceAll('"', '""')}"`).join(',')).join('\n'));
+    if (quizRows) {
+      const quiz = [rows[0], ...quizRows];
+      write('unit-quiz/Grade 1/G1Unit1.csv', quiz.map(row => row.map(v => `"${v.replaceAll('"', '""')}"`).join(',')).join('\n'));
+    }
+    if (quizAsset) write(`unit-quiz/${quizAsset}`, 'fixture image');
     json('data/curriculum.json', [{ title: 'Course Contents' },
       { title: 'Worksheets', submenu: [{ title: 'Worksheet 1', url: `?file=${curriculumSource}` }] },
       { title: 'Games' }]);
@@ -34,7 +39,7 @@ function runFixture({ videoCell = video, imageCell = image, answer = '2',
     if (!missingManifest) json('worksheet-video-correspondence.json', {
       worksheets: { [source]: {} }, videos: { count: { assets: { mp4: asset, captions: null } } },
     });
-    // Deliberately no images/ or videos/ directories: CI has no local media.
+    // Hosted worksheet media needs no local copies; quiz assets are local.
     const result = spawnSync(process.execPath, [join(root, 'scripts/validate.mjs')], { encoding: 'utf8' });
     assert.ifError(result.error);
     return { status: result.status, output: result.stdout + result.stderr };
@@ -49,10 +54,59 @@ test('hosted media and root correspondence files pass without local assets', () 
   assert.match(result.output, /0 error\(s\), 0 warning\(s\)/);
 });
 
+test('unit quizzes require 15 ordered questions with five final challenges', () => {
+  const quizRows = Array.from({ length: 15 }, (_, i) => [String(i + 1),
+    `${i >= 10 ? 'Challenge: ' : ''}What is ${i} + 1?`, String(i + 1), '', '']);
+  const good = runFixture({ quizRows });
+  assert.equal(good.status, 0, good.output);
+  const short = runFixture({ quizRows: quizRows.slice(0, 14) });
+  assert.equal(short.status, 1, short.output);
+  assert.match(short.output, /expected 15 questions including exactly 5 challenges/);
+  const misplaced = quizRows.map(row => [...row]);
+  misplaced[0][1] = 'Challenge: What is 0 + 1?';
+  misplaced[10][1] = 'What is 10 + 1?';
+  const wrongOrder = runFixture({ quizRows: misplaced });
+  assert.equal(wrongOrder.status, 1, wrongOrder.output);
+  assert.match(wrongOrder.output, /questions 11–15 must be challenges/);
+});
+
 test('blank, bar-separated, and JSON media cells are supported', () => {
   for (const videoCell of ['', `${video} | Grade 2/Unit 1/add.mp4`, JSON.stringify([video, 'Grade 2/Unit 1/add.mp4'])]) {
     const result = runFixture({ videoCell, imageCell: JSON.stringify([image]) });
     assert.equal(result.status, 0, result.output);
+  }
+});
+
+test('quiz-local images must exist and cannot escape the images folder', () => {
+  const quizAsset = 'images/Grade 1/Unit 3/UQ-G1U3Q14.webp';
+  const quizRows = Array.from({ length: 15 }, (_, i) => [String(i + 1),
+    `${i >= 10 ? 'Challenge: ' : ''}What is ${i} + 1?`, String(i + 1), '', '']);
+  quizRows[13][3] = quizAsset;
+  const good = runFixture({ quizRows, quizAsset });
+  assert.equal(good.status, 0, good.output);
+  const missing = runFixture({ quizRows });
+  assert.equal(missing.status, 1, missing.output);
+  assert.match(missing.output, /missing quiz image/);
+  quizRows[13][3] = 'images/../catalog.json';
+  const escaped = runFixture({ quizRows });
+  assert.equal(escaped.status, 1, escaped.output);
+  assert.match(escaped.output, /invalid media path/);
+});
+
+test('hosted quiz images use the approved root and encoded grade/unit paths', () => {
+  const url = 'https://media.ktoinfinity.com/images/unit-quiz-images/Grade%201/Unit%203/UQ-G1U3Q14.webp';
+  const quizRows = Array.from({ length: 15 }, (_, i) => [String(i + 1),
+    `${i >= 10 ? 'Challenge: ' : ''}What is ${i} + 1?`, String(i + 1), '', '']);
+  quizRows[13][3] = url;
+  const good = runFixture({ quizRows });
+  assert.equal(good.status, 0, good.output);
+  for (const bad of [url.replace('https:', 'http:'), url.replace('.com/', '.com.evil/'),
+    url.replace('Grade%201', 'Grade 1'), url.replace('Unit%203/', '../'),
+    url.replace('UQ-G1U3', 'UQ-G2U3'), `${url}?extra=1`]) {
+    quizRows[13][3] = bad;
+    const result = runFixture({ quizRows });
+    assert.equal(result.status, 1, result.output);
+    assert.match(result.output, /invalid media path|invalid hosted quiz image URL/);
   }
 });
 

@@ -1,0 +1,16 @@
+Question ID,Question Choices,Question Answers,Question Time,Hints Allowed,Hints,Solution,image
+1,How many sides does a quadrilateral have?,4|4 sides|4sides,100,N,,"A quadrilateral is a closed shape with four straight sides, so it has 4 sides.",
+2,Which shape is a quadrilateral?  (A) Triangle (B) Rectangle (C) Pentagon,b|B|Rectangle|rectangle,100,N,,"A rectangle has four straight sides, so choose B. A triangle has three sides and a pentagon has five.",
+3,Select. Is a square a quadrilateral? ~~Yes | No~~,Yes,100,N,,Yes. Every square has four straight sides and is therefore a quadrilateral.,
+4,What is special about a parallelogram? (A) Opposite sides are parallel   (B) All sides are curved  (C) It has 3 sides,A|a,100,N,,Choose A. A parallelogram has two pairs of parallel opposite sides.,
+5,"If lines would never cross even if extended, what do we call them?",Parallel|parallel,100,N,,"Lines in the same plane that never meet, even when extended in both directions, are parallel.",
+6,What makes a rhombus special?  (A) All sides are equal  (B) Only two sides are equal  (C) No sides are equal,A|a,100,N,,Choose A. A rhombus has four equal sides.,
+7,Select. Is every rhombus also a quadrilateral? ~~Yes | No~~,Yes,100,N,,"Yes. A rhombus has four straight sides, so it is a quadrilateral.",
+8,"If two opposite sides of a shape are parallel and the other two are also parallel, what shape could it be?",Parallelogram|parallelogram|Square|square|Rectangle|rectangle|Rhombus|rhombus,100,N,,"Two pairs of parallel opposite sides define a parallelogram. Rectangles, rhombuses and squares also satisfy this definition.",
+9,Select. Is a square also a rectangle? ~~Yes | No~~,Yes,100,N,,"Yes. A rectangle is a quadrilateral with four right angles. A square has four right angles, so it is a rectangle too.",
+10,A quadrilateral has 4 right angles. What shape could it be?,Rectangle|Square,100,N,,A quadrilateral with four right angles is a rectangle. A square is also possible when all four sides are equal.,
+11,Challenge: Three separate shapes have 13 sides altogether. Two are quadrilaterals. How many sides does the third shape have?,5,180,N,,The two quadrilaterals have 4 + 4 = 8 sides. The third has 13 - 8 = 5 sides.,
+12,"Challenge: A collection has 4 separate shapes, all triangles or quadrilaterals. They have 15 sides altogether. How many are quadrilaterals?",3,180,N,,"Four triangles would have 12 sides. Each quadrilateral adds one extra side, so 15 - 12 = 3 shapes are quadrilaterals.",
+13,Challenge: There are 5 separate quadrilaterals. Two are replaced with triangles. How many sides do all the shapes have now?,18,180,N,,Three quadrilaterals have 12 sides; two triangles have 6. Total: 18.,
+14,Challenge: Every shape in a group has two pairs of parallel sides. Which shape cannot belong? Choices: A) square | B) rectangle | C) triangle | D) rhombus Answer with the letter only.,C,180,N,,A triangle has no pair of parallel sides. Each of the other shapes has two pairs.,https://media.ktoinfinity.com/images/unit-quiz-images/Grade%203/Unit%209/UQ-G3U9Q14.webp
+15,Challenge: A shape is both a rectangle and a rhombus. How many right angles must it have?,4,180,N,,"Being a rectangle guarantees four right angles. Being a rhombus also guarantees equal sides, so it is a square.",
