@@ -59,7 +59,7 @@ The collection includes shape counting, area and perimeter, solids, coordinate g
 | 12 | 5 | Conic sections | 11, 13 |
 | 12 | 6 | Vectors | 11, 13 |
 
-`catalog.json` records each quiz's unit title, counts, timer total, difficulty labels, and the original CSV path and question ID of each worksheet question. Challenge content is maintained in `scripts/unit_quiz_challenges.py`. Existing worksheets and unit tests are unchanged.
+`catalog.json` records each quiz's unit title, counts, timer total, difficulty labels, and the original CSV path and question ID of each worksheet question. Quiz-only adaptations are maintained in `scripts/unit_quiz_overrides.py` and recorded in the catalog. Questions that required typed phrases use selectable choices; existing one-word, numerical, symbolic, and multiple-choice answers are retained. Challenge content is maintained in `scripts/unit_quiz_challenges.py`. Existing worksheets and unit tests are unchanged.
 
 From the repository root:
 

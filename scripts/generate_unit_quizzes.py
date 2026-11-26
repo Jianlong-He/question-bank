@@ -2,7 +2,8 @@
 """Build one 10-standard/5-challenge quiz for every Grade 1–12 unit.
 
 Standard questions are spread across regular worksheets in curriculum order.
-Their wording, answers, worked solutions and image references are preserved.
+Their wording, answers, worked solutions and image references are preserved,
+except for explicit quiz-only adaptations in STANDARD_OVERRIDES.
 Challenge content is explicitly authored in unit_quiz_challenges.py.
 """
 
@@ -16,6 +17,7 @@ from pathlib import Path
 
 from unit_quiz_challenges import CHALLENGES
 from unit_quiz_images import IMAGES, image_url
+from unit_quiz_overrides import STANDARD_OVERRIDES
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / 'unit-quiz'
@@ -115,10 +117,16 @@ def build():
                 row = dict(zip(HEADERS, [str(qid), source['Question Choices'].strip(),
                     (source.get('Question Answers') or source['Question Answer']).strip(),
                     seconds, 'N', '', source['Solution'].strip(), source.get('image', '').strip()]))
+                source_key = (path.relative_to(ROOT).as_posix(), source['Question ID'])
+                override = STANDARD_OVERRIDES.get(source_key)
+                if override:
+                    row.update(override)
                 rows.append(row)
                 provenance.append({'questionId': qid, 'difficulty': 'standard',
                     'sourceCsv': path.relative_to(ROOT).as_posix(),
                     'sourceQuestionId': source['Question ID']})
+                if override:
+                    provenance[-1]['adaptationSource'] = 'scripts/unit_quiz_overrides.py'
             for qid, (prompt, answer, solution) in enumerate(CHALLENGES[grade, unit], 11):
                 local_image = IMAGES.get((grade, unit, qid), '')
                 image = image_url(local_image) if local_image else ''

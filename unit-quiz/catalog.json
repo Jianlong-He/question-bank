@@ -3848,7 +3848,8 @@
         "questionId": 7,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 5/G5Unit 1/G5U1W2.csv",
-        "sourceQuestionId": "6"
+        "sourceQuestionId": "6",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 8,
@@ -4806,7 +4807,8 @@
         "questionId": 5,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 5/G5Unit 11/G5U11W2.csv",
-        "sourceQuestionId": "3"
+        "sourceQuestionId": "3",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 6,
@@ -9749,7 +9751,8 @@
         "questionId": 1,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 10/G10Unit 1/G10U1W1.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 2,
@@ -9803,7 +9806,8 @@
         "questionId": 10,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 10/G10Unit 1/G10U1W2.csv",
-        "sourceQuestionId": "6"
+        "sourceQuestionId": "6",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 11,
@@ -9997,7 +10001,8 @@
         "questionId": 10,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 10/G10Unit 3/G10U3W10.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 11,
@@ -10234,7 +10239,8 @@
         "questionId": 1,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 10/G10Unit 6/G10U6W1.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 2,
@@ -10539,7 +10545,8 @@
         "questionId": 3,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 10/G10Unit 9/G10U9W3.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 4,
@@ -10557,7 +10564,8 @@
         "questionId": 6,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 10/G10Unit 9/G10U9W3.csv",
-        "sourceQuestionId": "3"
+        "sourceQuestionId": "3",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 7,
@@ -10736,13 +10744,15 @@
         "questionId": 3,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 10/G10Unit 11/G10U11W3.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 4,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 10/G10Unit 11/G10U11W4.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 5,
@@ -10841,7 +10851,8 @@
         "questionId": 4,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 10/G10Unit 12/G10U12W2.csv",
-        "sourceQuestionId": "2"
+        "sourceQuestionId": "2",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 5,
@@ -10922,7 +10933,8 @@
         "questionId": 1,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 10/G10Unit 13/G10U13W1.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 2,
@@ -10946,7 +10958,8 @@
         "questionId": 5,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 10/G10Unit 13/G10U13W1.csv",
-        "sourceQuestionId": "4"
+        "sourceQuestionId": "4",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 6,
@@ -10970,7 +10983,8 @@
         "questionId": 9,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 10/G10Unit 13/G10U13W1.csv",
-        "sourceQuestionId": "6"
+        "sourceQuestionId": "6",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 10,
@@ -11504,7 +11518,8 @@
         "questionId": 1,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 11/G11Unit 6/G11U6W1.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 2,
@@ -11516,7 +11531,8 @@
         "questionId": 3,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 11/G11Unit 6/G11U6W3.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 4,
@@ -11540,7 +11556,8 @@
         "questionId": 7,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 11/G11Unit 6/G11U6W3.csv",
-        "sourceQuestionId": "4"
+        "sourceQuestionId": "4",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 8,
@@ -11809,7 +11826,8 @@
         "questionId": 3,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 11/G11Unit 9/G11U9W3.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 4,
@@ -11894,13 +11912,15 @@
         "questionId": 1,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 11/G11Unit 10/G11U10W1.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 2,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 11/G11Unit 10/G11U10W1.csv",
-        "sourceQuestionId": "2"
+        "sourceQuestionId": "2",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 3,
@@ -11912,7 +11932,8 @@
         "questionId": 4,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 11/G11Unit 10/G11U10W1.csv",
-        "sourceQuestionId": "4"
+        "sourceQuestionId": "4",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 5,
@@ -11936,7 +11957,8 @@
         "questionId": 8,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 11/G11Unit 10/G11U10W1.csv",
-        "sourceQuestionId": "8"
+        "sourceQuestionId": "8",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 9,
@@ -11997,7 +12019,8 @@
         "questionId": 2,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 11/G11Unit 11/G11U11W1.csv",
-        "sourceQuestionId": "2"
+        "sourceQuestionId": "2",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 3,
@@ -12033,7 +12056,8 @@
         "questionId": 8,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 11/G11Unit 11/G11U11W1.csv",
-        "sourceQuestionId": "8"
+        "sourceQuestionId": "8",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 9,
@@ -12088,7 +12112,8 @@
         "questionId": 1,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 11/G11Unit 12/G11U12W1.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 2,
@@ -12495,7 +12520,8 @@
         "questionId": 4,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 12/G12Unit 3/G12U3W4.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 5,
@@ -12671,7 +12697,8 @@
         "questionId": 1,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 12/G12Unit 5/G12U5W1.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 2,
@@ -12881,7 +12908,8 @@
         "questionId": 3,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 12/G12Unit 7/G12U7W3.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 4,
@@ -13014,7 +13042,8 @@
         "questionId": 9,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 12/G12Unit 8/G12U8W4.csv",
-        "sourceQuestionId": "6"
+        "sourceQuestionId": "6",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 10,
@@ -13063,7 +13092,8 @@
         "questionId": 1,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 12/G12Unit 9/G12U9W1.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 2,
@@ -13075,13 +13105,15 @@
         "questionId": 3,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 12/G12Unit 9/G12U9W3.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 4,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 12/G12Unit 9/G12U9W4.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 5,
@@ -13160,7 +13192,8 @@
         "questionId": 1,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 12/G12Unit 10/G12U10W1.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 2,
@@ -13190,19 +13223,22 @@
         "questionId": 6,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 12/G12Unit 10/G12U10W6.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 7,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 12/G12Unit 10/G12U10W7.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 8,
         "difficulty": "standard",
         "sourceCsv": "worksheets/Grade 12/G12Unit 10/G12U10W8.csv",
-        "sourceQuestionId": "1"
+        "sourceQuestionId": "1",
+        "adaptationSource": "scripts/unit_quiz_overrides.py"
       },
       {
         "questionId": 9,
